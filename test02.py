@@ -1,5 +1,5 @@
 def mulNum(a, b):
-    result = a * b
+    result = a * b + 1
     return result
     
 num01 = 10
